@@ -108,7 +108,13 @@
 <h2 align="center">🎯 Próximos degraus (em progresso)</h2>
 
 <p align="center">
-  <b>☁️ AWS na prática</b> (EC2/RDS pra produção do WAppAI/Duda) ·
+  <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">
+    <img src="https://img.shields.io/badge/AWS%20Certified%20Solutions%20Architect%20Associate-em%20prepara%C3%A7%C3%A3o-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS SAA em preparação" />
+  </a>
+</p>
+
+<p align="center">
+  ☁️ <b>AWS na prática</b> (EC2/RDS pra produção do WAppAI/Duda, rumo à certificação) ·
   <b>observabilidade/eval de agentes</b> · <b>RAG incremental</b> · <b>reranking</b> ·
   <b>biblioteca de tools por domínio</b> — o roadmap está anotado no
   <a href="https://github.com/pedrovisk19/wappai/blob/main/docs-public/STATUS.md"><b>STATUS do WAppAI</b></a>.
